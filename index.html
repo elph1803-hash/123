@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>International Telecom Business Management</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07111f;--panel:#0d1b2e;--panel2:#10243b;--text:#eef5ff;--muted:#9fb1c8;--accent:#37d4ff;--accent2:#7c6cff;--line:rgba(255,255,255,.1);--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 75% 10%,rgba(55,212,255,.13),transparent 30%),radial-gradient(circle at 10% 30%,rgba(124,108,255,.12),transparent 28%),var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.5}a{color:inherit;text-decoration:none}.wrap{max-width:var(--max);margin:auto;padding:0 28px}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(7,17,31,.82);backdrop-filter:blur(16px);z-index:20}
+.logo{font-weight:800;letter-spacing:-.03em}.logo span{color:var(--accent)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:10px;border:1px solid var(--line);font-weight:700;font-size:14px;transition:.2s}.btn.primary{background:linear-gradient(135deg,var(--accent),#5f8cff);color:#04101b;border:0}.btn:hover{transform:translateY(-2px)}
+.hero{padding:90px 0 80px;display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center}.eyebrow{color:var(--accent);font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,74px);line-height:1.02;letter-spacing:-.055em;margin:18px 0}.hero h1 em{font-style:normal;background:linear-gradient(90deg,#fff,var(--accent));-webkit-background-clip:text;color:transparent}.hero p{font-size:19px;color:var(--muted);max-width:680px}.actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.visual{height:430px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,rgba(16,36,59,.9),rgba(8,20,35,.9));position:relative;overflow:hidden}.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:42px 42px}.orbit{position:absolute;border:1px solid rgba(55,212,255,.25);border-radius:50%;width:470px;height:220px;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-18deg)}.orbit.o2{width:360px;height:160px;transform:translate(-50%,-50%) rotate(25deg);border-color:rgba(124,108,255,.3)}.node{position:absolute;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 24px var(--accent)}.n1{left:20%;top:31%}.n2{right:22%;top:27%}.n3{left:47%;bottom:23%;background:#8f84ff}.n4{right:13%;bottom:35%}.core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:110px;height:110px;border-radius:50%;display:grid;place-items:center;background:rgba(55,212,255,.08);border:1px solid rgba(55,212,255,.5);box-shadow:0 0 70px rgba(55,212,255,.14);font-size:12px;text-align:center;font-weight:800}
+section{padding:86px 0}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:38px}.section-head h2{font-size:40px;letter-spacing:-.04em;margin:8px 0}.section-head p{color:var(--muted);max-width:570px;margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:rgba(13,27,46,.72);border:1px solid var(--line);border-radius:18px;padding:25px}.card .num{color:var(--accent);font-weight:800;font-size:13px}.card h3{margin:10px 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:0}
+.ecosystem{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-items:center}.eco{padding:22px 12px;text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;font-size:13px;font-weight:700}.arrow{text-align:center;color:var(--accent);font-size:22px}
+.models{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.model{min-height:170px;padding:20px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(160deg,var(--panel2),var(--panel));}.model strong{font-size:28px;color:var(--accent)}.model h3{margin:8px 0}.model p{font-size:13px;color:var(--muted)}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:20px}.kbox{border:1px solid var(--line);background:var(--panel);border-radius:18px;padding:24px}.kbox h3{margin-top:0}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{padding:9px 11px;border-radius:9px;background:#132943;color:#d9e7f8;font-size:12px;border:1px solid var(--line)}
+.formula{margin-top:18px;padding:20px;border-radius:14px;background:#071522;border:1px solid rgba(55,212,255,.2);font-weight:800;letter-spacing:.02em}.case{display:grid;grid-template-columns:1fr 1fr;gap:20px}.case .card{min-height:230px}
+.timeline{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.step{padding:20px 16px;border-top:2px solid var(--accent);background:var(--panel);border-radius:0 0 14px 14px}.step b{display:block;margin-bottom:7px}.step span{font-size:13px;color:var(--muted)}
+.cta{margin:30px 0 80px;padding:55px;border-radius:24px;border:1px solid rgba(55,212,255,.22);background:linear-gradient(120deg,rgba(55,212,255,.09),rgba(124,108,255,.08));text-align:center}.cta h2{font-size:38px;margin:0 0 12px;letter-spacing:-.04em}.cta p{color:var(--muted);max-width:650px;margin:0 auto 25px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:12px}
+.reveal{opacity:0;transform:translateY(18px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.visual{height:330px}.cards,.models{grid-template-columns:1fr 1fr}.ecosystem{grid-template-columns:1fr 1fr}.arrow{display:none}.kpi,.case{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}.navlinks{display:none}}
+@media(max-width:560px){.wrap{padding:0 18px}.hero{padding-top:55px}.hero h1{font-size:44px}.cards,.models,.timeline{grid-template-columns:1fr}.section-head{display:block}.section-head h2{font-size:32px}.cta{padding:34px 20px}.cta h2{font-size:30px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap" style="width:100%;display:flex;align-items:center;justify-content:space-between"><a class="logo" href="#">ITBM<span>.</span></a><div class="navlinks"><a href="#about">О курсе</a><a href="#program">Программа</a><a href="#models">Wholesale</a><a href="#kpi">KPI</a><a href="#case">Кейс</a></div><a class="btn primary" href="#start">Начать</a></div></nav>
+
+<main>
+<section class="hero"><div class="wrap" style="display:contents"><div><div class="eyebrow">Executive Telecom Education</div><h1>International Telecom <em>Business Management</em></h1><p>Практический курс по управлению международным телекоммуникационным бизнесом: операторское взаимодействие, wholesale-модели, коммерческая экономика и KPI.</p><div class="actions"><a class="btn primary" href="#program">Смотреть программу</a><a class="btn" href="#case">Посмотреть кейс</a></div></div><div class="visual"><div class="grid"></div><div class="orbit"></div><div class="orbit o2"></div><div class="node n1"></div><div class="node n2"></div><div class="node n3"></div><div class="node n4"></div><div class="core">GLOBAL<br>TELECOM<br>BUSINESS</div></div></div></section>
+
+<section id="about"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Why this course</div><h2>От трафика — к прибыльному бизнесу</h2></div><p>Международный телеком — это одновременно технологии, коммерция, финансы, партнерства и управление рисками.</p></div><div class="cards reveal">
+<div class="card"><div class="num">01</div><h3>Глобальная экосистема</h3><p>Операторы, carriers, hubs, aggregators и digital providers работают в единой цепочке создания ценности.</p></div>
+<div class="card"><div class="num">02</div><h3>Сложная экономика</h3><p>Revenue зависит не только от volume: важны rates, termination costs, FX, discounts и margin.</p></div>
+<div class="card"><div class="num">03</div><h3>Партнерские отношения</h3><p>Commercial, technical, financial и operational interaction определяют качество бизнеса.</p></div>
+</div></div></section>
+
+<section id="program"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Course architecture</div><h2>Программа курса</h2></div><p>От устройства рынка и interconnect до profitability, risk management и принятия бизнес-решений.</p></div><div class="cards reveal">
+<div class="card"><div class="num">01</div><h3>International Telecom Ecosystem</h3><p>Роли MNO, fixed operators, international carriers, transit providers, hubs, CPaaS и MVNO.</p></div>
+<div class="card"><div class="num">02</div><h3>Operator Interaction</h3><p>Commercial negotiation, contracting, interconnection, traffic exchange, quality, billing и settlement.</p></div>
+<div class="card"><div class="num">03</div><h3>Wholesale Business</h3><p>Direct interconnect, transit, hub, aggregation и platform/digital wholesale модели.</p></div>
+<div class="card"><div class="num">04</div><h3>Pricing & Economics</h3><p>Rate management, unit economics, volume discounts, cost base и управление margin.</p></div>
+<div class="card"><div class="num">05</div><h3>Partner Management</h3><p>Оценка потенциала, качества, финансовой устойчивости, credit exposure и strategic relevance.</p></div>
+<div class="card"><div class="num">06</div><h3>Risk & Compliance</h3><p>Fraud, bypass, artificial traffic, credit, counterparty и regulatory risks.</p></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="section-head"><div><div class="eyebrow">Market structure</div><h2>Как движется международный трафик</h2></div></div><div class="ecosystem reveal">
+<div class="eco">Customer</div><div class="arrow">→</div><div class="eco">Local Operator</div><div class="arrow">→</div><div class="eco">International Carrier</div>
+<div class="eco">Transit / Hub</div><div class="arrow">→</div><div class="eco">Destination Operator</div><div class="arrow">→</div><div class="eco">End User</div>
+</div></div></section>
+
+<section id="models"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Wholesale</div><h2>5 моделей международного wholesale</h2></div><p>Каждая модель имеет свою value proposition, cost base, revenue logic и профиль рисков.</p></div><div class="models reveal">
+<div class="model"><strong>01</strong><h3>Direct</h3><p>Прямой interconnect между операторами.</p></div>
+<div class="model"><strong>02</strong><h3>Transit</h3><p>Передача трафика через международного партнера.</p></div>
+<div class="model"><strong>03</strong><h3>Hub</h3><p>Централизованная работа с множеством направлений.</p></div>
+<div class="model"><strong>04</strong><h3>Aggregation</h3><p>Консолидация трафика от нескольких клиентов.</p></div>
+<div class="model"><strong>05</strong><h3>Platform</h3><p>Digital wholesale через платформы и API.</p></div>
+</div></div></section>
+
+<section id="kpi"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Performance management</div><h2>KPI, которые управляют бизнесом</h2></div><p>Фокус курса — увидеть связь между operational metrics и финансовым результатом.</p></div><div class="kpi reveal">
+<div class="kbox"><h3>Commercial</h3><div class="tags"><span class="tag">Revenue</span><span class="tag">Traffic Volume</span><span class="tag">Average Rate</span><span class="tag">Revenue / Unit</span><span class="tag">Partner Growth</span></div></div>
+<div class="kbox"><h3>Financial</h3><div class="tags"><span class="tag">Gross Margin</span><span class="tag">Contribution</span><span class="tag">EBITDA</span><span class="tag">Cost / Unit</span><span class="tag">DSO</span></div></div>
+<div class="kbox"><h3>Operational</h3><div class="tags"><span class="tag">ASR</span><span class="tag">ACD</span><span class="tag">PDD</span><span class="tag">Delivery Rate</span><span class="tag">QoS</span></div></div>
+<div class="kbox"><h3>Risk</h3><div class="tags"><span class="tag">Fraud Loss</span><span class="tag">Bad Debt</span><span class="tag">Credit Exposure</span><span class="tag">Dispute Value</span></div></div></div>
+<div class="formula reveal">Traffic → Revenue → Gross Margin → Contribution / EBITDA</div></div></section>
+
+<section id="case"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Business simulation</div><h2>Практический кейс</h2></div><p>Участник не просто изучает показатели — он принимает управленческое решение.</p></div><div class="case reveal">
+<div class="card"><div class="num">CASE</div><h3>Новый wholesale-партнер</h3><p>Партнер предлагает увеличить traffic на <b>200%</b>, при этом снизить price на <b>15%</b>, cost — на <b>5%</b>, а payment terms увеличить на <b>30 дней</b>.</p></div>
+<div class="card"><div class="num">DECISION</div><h3>Принимать или нет?</h3><p>Рассчитать влияние на revenue и margin, определить credit limit, необходимые данные и условия контракта, а также набор KPI для мониторинга.</p></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="section-head"><div><div class="eyebrow">Learning outcomes</div><h2>Что участник сможет делать</h2></div></div><div class="timeline reveal">
+<div class="step"><b>Understand</b><span>Понимать структуру международного телеком-рынка.</span></div>
+<div class="step"><b>Analyze</b><span>Анализировать partners, traffic и unit economics.</span></div>
+<div class="step"><b>Optimize</b><span>Управлять pricing, margin и profitability.</span></div>
+<div class="step"><b>Control</b><span>Работать с KPI, quality и risk.</span></div>
+<div class="step"><b>Decide</b><span>Принимать data-driven business decisions.</span></div>
+</div></div></section>
+
+<section id="start"><div class="wrap"><div class="cta"><h2>From Telecom Operations<br>to Telecom Business Management</h2><p>Соединяем технологии, коммерческую стратегию, финансовую эффективность и международные партнерства в единую систему управления.</p><a class="btn primary" href="mailto:training@example.com?subject=International%20Telecom%20Business%20Management">Запросить программу курса</a></div></div></section>
+</main>
+
+<footer><div class="wrap">International Telecom Business Management · Executive Telecom Education</div></footer>
+<script>
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(x=>obs.observe(x));
+</script>
+</body>
+</html>
